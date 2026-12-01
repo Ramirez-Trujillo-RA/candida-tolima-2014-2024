@@ -1,9 +1,9 @@
 # Public de-identified datasets for the Candida Tolima 2014–2024 study
 
-This folder contains the public-use de-identified datasets supporting the manuscript:
+This folder contains the public-use de-identified datasets supporting the published article:
 
 **Clinical and microbiological epidemiology of *Candida* infections in a high-complexity hospital in Tolima, Colombia (2014–2024)**
-PLOS ONE manuscript: PONE-D-26-11229
+Published in PLOS ONE: https://doi.org/10.1371/journal.pone.0354684
 
 ## Authors
 
@@ -11,10 +11,15 @@ PLOS ONE manuscript: PONE-D-26-11229
 * Paula Katerine Carvajal Hernández — ORCID: 0000-0002-5024-1019
 * Ángel González Marín — ORCID: 0000-0002-7052-7938
 
+## Research group and institutional recognition
+
+The Microbiology Research Group (MICROBA), Universidad de Antioquia, Medellín, Colombia, is acknowledged in the documentation of this research. This recognition does not change authorship, copyright ownership or licensing of the research materials.
+
 ## Repository and DOI
 
-* Zenodo DOI: https://doi.org/10.5281/zenodo.18765373
-* GitHub repository: https://github.com/rafaelramirezt-del/candida-tolima-2014-2024
+* Zenodo DOI (as recorded in the original dataset documentation): https://doi.org/10.5281/zenodo.18765373
+* Archived materials cited in the published article: https://doi.org/10.5281/zenodo.20817342
+* GitHub repository: https://github.com/Ramirez-Trujillo-RA/candida-tolima-2014-2024
 
 ## Files included
 
