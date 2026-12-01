@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "Please cite both the archived dataset and the associated published article when using these materials."
+type: dataset
+title: "Public-use de-identified datasets and reproducible materials for Candida infections in Tolima, Colombia (2014–2024)"
+authors:
+  - family-names: "Ramirez-Trujillo"
+    given-names: "Rafael A."
+  - family-names: "Carvajal Hernández"
+    given-names: "Paula"
+  - family-names: "González"
+    given-names: "Ángel"
+doi: 10.5281/zenodo.20817342
+version: "1.1.1"
+date-released: "2026-06-23"
+repository-code: https://github.com/Ramirez-Trujillo-RA/candida-tolima-2014-2024
+url: https://zenodo.org/records/20817342
+keywords:
+  - Candida
+  - candidemia
+  - hospital epidemiology
+  - antifungal susceptibility
+  - Colombia
+  - reproducible research
+preferred-citation:
+  type: article
+  title: "Clinical and microbiological epidemiology of Candida infections in a high-complexity hospital in Tolima, Colombia (2014–2024)"
+  authors:
+    - family-names: "Ramírez-Trujillo"
+      given-names: "Rafael A."
+    - family-names: "Carvajal-Hernández"
+      given-names: "Paula"
+    - family-names: "González"
+      given-names: "Ángel"
+  journal: "PLOS ONE"
+  year: 2026
+  volume: 21
+  issue: 7
+  doi: 10.1371/journal.pone.0354684
