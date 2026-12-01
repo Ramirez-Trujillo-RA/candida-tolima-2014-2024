@@ -14,6 +14,16 @@ Ramírez-Trujillo RA, Carvajal-Hernández P, González Á (2026). Clinical and m
 - Archived data and code: [10.5281/zenodo.20817342](https://doi.org/10.5281/zenodo.20817342) (Zenodo v1.1.1, 23 June 2026).
 - PMID: [42497227](https://pubmed.ncbi.nlm.nih.gov/42497227/).
 
+## Authors and ORCID
+
+- Rafael Augusto Ramírez-Trujillo — [ORCID](https://orcid.org/0000-0001-9355-1765)
+- Paula Katerine Carvajal Hernández — [ORCID](https://orcid.org/0000-0002-5024-1019)
+- Ángel González Marín — [ORCID](https://orcid.org/0000-0002-7052-7938)
+
+## Research group and institutional recognition
+
+The Microbiology Research Group (MICROBA), Universidad de Antioquia, Medellín, Colombia, is acknowledged in the documentation of this research. This recognition does not change authorship, copyright ownership or licensing of the research materials.
+
 ## Contents
 
 | Location | Contents |
