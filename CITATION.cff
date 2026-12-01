@@ -5,10 +5,13 @@ title: "Public-use de-identified datasets and reproducible materials for Candida
 authors:
   - family-names: "Ramirez-Trujillo"
     given-names: "Rafael A."
+    orcid: https://orcid.org/0000-0001-9355-1765
   - family-names: "Carvajal Hernández"
     given-names: "Paula"
+    orcid: https://orcid.org/0000-0002-5024-1019
   - family-names: "González"
     given-names: "Ángel"
+    orcid: https://orcid.org/0000-0002-7052-7938
 doi: 10.5281/zenodo.20817342
 version: "1.1.1"
 date-released: "2026-06-23"
@@ -27,10 +30,13 @@ preferred-citation:
   authors:
     - family-names: "Ramírez-Trujillo"
       given-names: "Rafael A."
+      orcid: https://orcid.org/0000-0001-9355-1765
     - family-names: "Carvajal-Hernández"
       given-names: "Paula"
+      orcid: https://orcid.org/0000-0002-5024-1019
     - family-names: "González"
       given-names: "Ángel"
+      orcid: https://orcid.org/0000-0002-7052-7938
   journal: "PLOS ONE"
   year: 2026
   volume: 21
